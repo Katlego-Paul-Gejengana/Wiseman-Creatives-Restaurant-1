@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wiseman Creatives Restaurant</title>
+
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Mobile Optimization -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- =====================================================
+     NAVIGATION BAR — NOW FULLY RESPONSIVE AND VISIBLE
+===================================================== -->
+<nav>
+    <div class="logo">Wiseman Creatives</div>
+
+    <!-- Hamburger for mobile -->
+    <div class="menu-btn" onclick="toggleMenu()">&#9776;</div>
+
+    <ul id="nav-links">
+        <li onclick="scrollToSection('home')">Home</li>
+        <li onclick="scrollToSection('about')">About</li>
+        <li onclick="scrollToSection('menu')">Menu</li>
+        <li onclick="scrollToSection('contact')">Contact</li>
+    </ul>
+</nav>
+
+
+
+<!-- =====================================================
+     HOME — SLIDESHOW WITH REAL RESTAURANT IMAGES
+===================================================== -->
+<section id="home" class="section">
+    <h1>Welcome to <strong>Wiseman Creatives</strong></h1>
+    <p class="subtitle">A taste of South African tradition <strong>• Johannesburg</strong></p>
+
+    <!-- Slideshow -->
+    <div class="slideshow-container">
+
+        <div class="slide fade">
+            <img src="resources/SlideShow/HomeSlideShow-3by2-pic1.jpeg">
+        </div>
+
+        <div class="slide fade">
+            <img src="resources/SlideShow/HomeSlideShow-3by2-pic2.jpeg">
+        </div>
+
+        <div class="slide fade">
+            <img src="resources/SlideShow/HomeSlideShow-3by2-pic3.jpeg">
+        </div>
+    </div>
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT SECTION
+===================================================== -->
+<section id="about" class="section">
+    <h2>About Us</h2>
+
+    <div class="image-box">
+        <img src="resources/AboutUs-3by2-pic1.jpeg">
+    </div>
+
+    <p class="center-text">
+        Wiseman Creatives is a modern restaurant located in the heart of 
+        Johannesburg, dedicated to offering an exceptional culinary 
+        experience that celebrates the finest seasonal ingredients. At 
+        Wiseman Creatives, we believe that great food begins with great 
+        ingredients, which is why we work closely with local farms and 
+        producers. By sourcing fresh, sustainable, and ethically grown 
+        produce, our chefs ensure that every dish on our menu highlights 
+        the natural flavors of the season. This commitment allows us to 
+        craft meals that are not only delicious but also support the local 
+        community and promote environmentally conscious dining.
+    </p>
+
+    <p class="center-text">
+        Our menu is designed to evolve with the seasons, reflecting the peak 
+        freshness of ingredients and the creative vision of our culinary 
+        team. Each week, our chefs explore new ideas and adapt classic 
+        recipes, transforming seasonal vegetables, proteins, and spices 
+        into beautifully plated dishes. This approach keeps every visit to 
+        Wiseman Creatives unique, allowing our guests to enjoy innovative 
+        flavors and inventive presentations that are thoughtfully curated 
+        for both taste and aesthetic appeal. From vibrant starters to 
+        hearty mains and indulgent desserts, every item is handcrafted with
+        care and attention to detail.
+    </p>
+
+    <p class="center-text">
+        At Wiseman Creatives, we are passionate about creating a warm and 
+        communal dining experience. Our restaurant is designed to feel 
+        inviting, with a relaxed yet stylish atmosphere where friends, 
+        families, and colleagues can gather to share memorable meals. The 
+        open kitchen concept allows diners to watch our chefs at work, 
+        adding an interactive and engaging element to the dining experience. 
+        This transparency reflects our belief in honesty and authenticity 
+        in cooking, where the quality of the ingredients and the skill of 
+        the chefs take center stage.
+    </p>
+
+    <p class="center-text">
+        Beyond the food, we aim to create a space where every guest feels 
+        valued and cared for. Our team is committed to attentive, 
+        personalized service, ensuring that each visit is not just a meal 
+        but a lasting experience. Whether you are celebrating a special 
+        occasion, enjoying a casual lunch, or exploring new flavors, 
+        Wiseman Creatives is a destination that combines innovation, 
+        tradition, and community. We invite you to join us, savor the 
+        tastes of the season, and discover why our approach to food and 
+        hospitality makes every visit truly unforgettable.
+    </p>
+    
+</section>
+
+
+
+<!-- =====================================================
+     MENU — REALISTIC RESTAURANT MENU
+===================================================== -->
+<section id="menu" class="section">
+    <h2>Food Menu</h2>
+
+    <div class="image-box">
+        <img src="resources/Menu-3by1-pic1.jpeg">
+    </div>
+
+    <h3 class="menu-header">Starters</h3>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>1. Biltong & Droëwors Platter</h4>
+            <p>Air-dried beef, spiced sausage, pickles, and sliced cheese</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>2. Butternut & Cinnamon Soup</h4>
+            <p>Creamy roasted butternut with cinnamon, nutmeg, and a hint of peri-peri.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>3. Smoked Snoek Pâté</h4>
+            <p>Traditional Cape fish blended with lemon, garlic, and cream cheese; served with toasted bread.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>4. Mini Bobotie Phyllo Cups</h4>
+            <p>Small crispy cups filled with spiced minced beef, curry, egg custard, and golden raisins.</p>
+        </div>
+        <div class="menu-item">
+            <h4>5. Vetkoek Bites with Savory Mince</h4>
+            <p>Mini deep-fried buns filled with curried mince or served with apricot jam.</p>
+        </div>
+        <div class="menu-item">
+            <h4>6. Chakalaka Bruschetta</h4>
+            <p>Traditional spicy vegetable relish served over toasted bread with herbs.</p>
+        </div>
+        <div class="menu-item">
+            <h4>7. Halloumi “Braai” Skewers</h4>
+            <p>Grilled cheese cubes marinated in chutney and BBQ spices.</p>
+        </div>
+        <div class="menu-item">
+            <h4>8. Sweetcorn “Mielie” Fritters</h4>
+            <p>Crispy golden maize fritters served with a chili mayo or honey butter.</p>
+        </div>
+        <div class="menu-item">
+            <h4>9. Peri-Peri Mussels</h4>
+            <p>Steamed mussels in garlic chili sauce inspired by Mozambique influence.</p>
+        </div>
+        <div class="menu-item">
+            <h4>10. Chicken Livers in Creamy Peri-Peri Sauce</h4>
+            <p>Pan-fried livers in spicy, creamy sauce — a beloved South African starter served with toasted Portuguese roll.</p>
+        </div>
+        <div class="menu-item">
+            <h4>11. Sosaties (Skewers)</h4>
+            <p>Mini skewers of lamb or chicken marinated in curry, chutney, and apricot.</p>
+        </div>
+        <div class="menu-item">
+            <h4>12. Cape Malay Lentil Soup</h4>
+            <p>Warm, mildly spiced soup with hints of turmeric and coriander.</p>
+        </div>
+    </div>
+
+    <h3 class="menu-header">Mains</h3>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>1. Braai Beef Steak</h4>
+            <p>Grilled to perfection over a wood or charcoal fire, served with chakalaka and pap (maize porridge).</p>
+        </div>
+        <div class="menu-item">
+            <h4>2. Peri-Peri Chicken</h4>
+            <p>Marinated in spicy peri-peri sauce and flame-grilled, served with roasted vegetables.</p>
+        </div>
+        <div class="menu-item">
+            <h4>3. Bobotie</h4>
+            <p>Cape Malay classic: curried minced beef baked with an egg custard topping, served with yellow rice and chutney.</p>
+        </div>
+        <div class="menu-item">
+            <h4>4. Potjiekos (Slow-Cooked Stew)</h4>
+            <p>Traditional stew with meat, vegetables, and rich spices, slow-cooked in a cast-iron pot.</p>
+        </div>
+        <div class="menu-item">
+            <h4>5. Sosaties (Skewered Lamb or Chicken)</h4>
+            <p>Marinated in curry, apricot, and chutney, grilled and served with side salad or pap.</p>
+        </div>
+        <div class="menu-item">
+            <h4>6. Grilled Snoek</h4>
+            <p>Cape fish grilled with apricot glaze, served with roasted potatoes or samp.</p>
+        </div>
+        <div class="menu-item">
+            <h4>7. Pap and Sheba Sauce</h4>
+            <p>Creamy maize porridge (pap) served with rich tomato-and-onion “sheba” sauce and choice of meat.</p>
+        </div>
+        <div class="menu-item">
+            <h4>8. Boerewors Roll</h4>
+            <p>Traditional South African sausage served with caramelized onions and mustard, with fries or pap.</p>
+        </div>
+        <div class="menu-item">
+            <h4>9. Ostrich Steak</h4>
+            <p>Lean ostrich steak grilled and served with roasted root vegetables and red wine jus.</p>
+        </div>
+        <div class="menu-item">
+            <h4>10. Vetkoek with Savory Mince</h4>
+            <p>Deep-fried dough buns filled with spiced minced beef, served with chutney or salad.</p>
+        </div>
+        <div class="menu-item">
+            <h4>11. Cape Malay Chicken Curry</h4>
+            <p>Mild curry with chicken, apricots, almonds, and aromatic spices, served with rice.</p>
+        </div>
+        <div class="menu-item">
+            <h4>12. Pickled Herring & Samp</h4>
+            <p>Slow-cooked maize (samp) with pickled herring and a side of seasonal vegetables.</p>
+        </div>
+        <div class="menu-item">
+            <h4>13. Grilled Linefish</h4>
+            <p>Fresh local linefish grilled with lemon butter, served with a side of roasted vegetables or rice.</p>
+        </div>
+        <div class="menu-item">
+            <h4>14. Lamb Shank Braai</h4>
+            <p>Slow-cooked lamb shank in traditional South African spices, served with mashed potato or pap.</p>
+        </div>
+        <div class="menu-item">
+            <h4>15. Chakalaka & Bean Stew</h4>
+            <p>Spicy vegetable and bean stew served with a side of maize porridge or crusty bread — a vegetarian-friendly favorite.</p>
+        </div>
+        
+    </div>
+
+    <h3 class="menu-header">Desserts</h3>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>1. Malva Pudding</h4>
+            <p>Sweet, spongy pudding soaked in a rich apricot and cream sauce, served warm with custard or ice cream.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>2. Milk Tart (Melktert)</h4>
+            <p>Creamy milk-based custard with a hint of cinnamon in a crisp pastry shell.</p>
+        </div>
+        <div class="menu-item">
+            <h4>3. Koeksisters</h4>
+            <p>Deep-fried braided dough soaked in syrup — golden, sticky, and delightfully sweet.</p>
+        </div>
+        <div class="menu-item">
+            <h4>4. Peppermint Crisp Tart</h4>
+            <p>No-bake dessert made with layers of tennis biscuits, caramel, cream, and peppermint chocolate.</p>
+        </div>
+        <div class="menu-item">
+            <h4>5. Samp and Sorghum Pudding</h4>
+            <p>Slow-cooked maize and sorghum grains in sweet milk, lightly spiced and served warm.</p>
+        </div>
+        <div class="menu-item">
+            <h4>6. Amarula Cream Cheesecake</h4>
+            <p>Creamy cheesecake infused with South African Amarula liqueur, served with chocolate drizzle.</p>
+        </div>
+        <div class="menu-item">
+            <h4>7. Cape Brandy Pudding</h4>
+            <p>Moist sponge pudding soaked in brandy sauce, served with whipped cream — a Cape classic.</p>
+        </div>
+    </div>
+</section>
+
+<section id="menu" class="section">
+    <h2>Drinks Menu</h2>
+
+    <div class="image-box">
+        <img src="resources/DrinksMenu-3by1-pic2.jpeg">
+    </div>
+
+    <h3 class="menu-header">Alcoholic Beverages</h3>
+   
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>1. Castle Lager</h4>
+        </div>
+        <div class="menu-item">
+            <h4>2. Savanna Dry Cider</h4>
+        </div>
+        <div class="menu-item">
+            <h4>3. Amarula Cream Liqueur</h4>
+        </div>
+        <div class="menu-item">
+            <h4>4. Pinotage Wine(Red or White)</h4>
+        </div>
+        <div class="menu-item">
+            <h4>5. Chenin Blanc</h4>
+        </div>
+        <div class="menu-item">
+            <h4>6. Drakensberg Gin & Tonic</h4>
+        </div>
+        <div class="menu-item">
+            <h4>7. Castle Milk Stout</h4>
+        </div>
+    </div>
+
+    <h3 class="menu-header">Non-Alcoholic Beverages</h3>
+   
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>1. Rooibos Iced Tea</h4>
+        </div>
+        <div class="menu-item">
+            <h4>2. Sparkling Water</h4>
+        </div>
+        <div class="menu-item">
+            <h4>3. Fruit Juice Selection</h4>
+        </div>
+        <div class="menu-item">
+            <h4>4. Hibiscus (Sobolo) Drink</h4>
+        </div>
+        <div class="menu-item">
+            <h4>5. Ginger Beer</h4>
+        </div>
+        <div class="menu-item">
+            <h4>6. Hot Rooibos Tea</h4>
+        </div>
+        <div class="menu-item">
+            <h4>7. Coffee</h4>
+        </div>
+        
+    </div>
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT — REAL GOOGLE MAPS EMBED + DETAILS
+===================================================== -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <!-- PIN DROP GOOGLE MAP -->
+    <div class="map-container">
+        <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27169.054378516487!2d28.128000101685723!3d-25.99749851540895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e956bf9f90676c1%3A0xd3a0c098578f13c1!2sThembisa%2C%20South%20Africa!5e0!3m2!1sen!2s!4v1700000000000" 
+    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+
+    </div>
+
+    <p class="center-text">
+        <strong>Address:</strong> 176 Main Line st, Tembisa, Ekurhuleni, 1632<br>
+        <strong>Email:</strong> reservations@wisemancreatives.com<br>
+        <strong>Hours:</strong> Tue–Sat • 7AM–11:30PM, Sun–Mon • 7:30PM–10PM
+    </p>
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+<footer>
+    © 2025 Wiseman Creatives Restaurant — All Rights Reserved
+</footer>
+
+
+<!-- JS File -->
+<script src="script.js"></script>
+</body>
+</html>
